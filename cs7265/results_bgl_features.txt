@@ -1,0 +1,30 @@
+lines: 4,747,963  parsed: 4,747,963  unparsed: 0  failure-labelled: 348,460 (7.34%)   [paper: 4,747,963 / 348,460 = 7.34%]
+event templates: 778   [paper: 385]
+  E1      1,706,751  KERNEL INFO: generating <*>
+  E2        442,966  KERNEL INFO: iar <*> dear <*>
+  E3        295,764  KERNEL INFO: <*> double-hummer alignment exceptions
+  E4        267,725  KERNEL INFO: <*> floating point alignment exceptions
+  E5        201,206  KERNEL INFO: CE sym <*> at <HEX>, mask <HEX>
+  E6        152,734  KERNEL FATAL: data TLB error interrupt
+  E7        135,092  KERNEL INFO: <*> microseconds spent in the rbs signal handler during <*> calls. <*> microseconds was the maxim
+  E8        135,092  KERNEL INFO: <*> total interrupts. <*> critical input interrupts. <*> microseconds total spent on critical inp
+  E9        105,924  KERNEL INFO: instruction cache parity error corrected
+  E10        84,168  MMCS ERROR: idoproxydb hit ASSERT condition: ASSERT <*> Source file=idotransportmgr.cpp Source <*> Function=in
+  E11        63,491  KERNEL FATAL: data storage interrupt
+  E12        54,354  KERNEL INFO: ciod: generated <*> core files for program <*>
+  E13        47,563  KERNEL FATAL: instruction address: <HEX>
+  E14        41,816  APP FATAL: ciod: Error loading <*> invalid or missing program image, Permission denied
+  E15        39,457  KERNEL INFO: ciod: Received signal <*> <*> <*> address=<HEX>
+  E16        34,671  APP FATAL: ciod: LOGIN <*> failed: No such file or directory
+  E17        33,939  KERNEL INFO: <*> ddr errors(s) detected and corrected on rank <*> symbol <*> bit <*>
+  E18        33,933  KERNEL INFO: 
+  E19        29,040  APP FATAL: ciod: Error loading <*> invalid or missing program image, No such file or directory
+  E20        28,485  KERNEL INFO: total of <*> ddr error(s) detected and corrected
+  E21        26,546  APP FATAL: ciod: Error reading message prefix on CioStream socket to <*> Link has been severed
+  E22        26,426  KERNEL FATAL: Lustre mount FAILED : <*> : point <*>
+  E23        22,175  KERNEL INFO: Kernel detected <*> integer alignment exceptions <*> iar <HEX>, dear <HEX> <*> iar <HEX>, dear <H
+  E24        22,115  KERNEL FATAL: <*> <*> <*> <*>
+  E25        21,000  APP FATAL: ciod: Error loading <*> invalid or missing program image, Exec format error
+hours with messages: 3,607   span: 214.7 days
+windows: 4,938  anomalous: 2,439  (49.39%)   window 6 h, step 1 h
+wrote hdfs://localhost:9000/user/mehmet/bgl_features   elapsed 18 s   cores 2

@@ -1,0 +1,21 @@
+split: train 3,951 (anomalous 2,014)  test 987 (anomalous 425)  seed 42
+valid: core 3,161 (anomalous 1,649)  validation 790 (anomalous 365)
+class weights (train): positive 0.98
+A. baselines, default threshold, raw counts (compare with paper)
+  Logistic regression                      P 0.940  R 0.624  F 0.750  PR-AUC 0.877  train 4 s
+  Decision tree                            P 0.970  R 0.605  F 0.745  PR-AUC 0.767  train 1 s
+  Linear SVM                               P 0.993  R 0.325  F 0.489  PR-AUC 0.787  train 8 s
+B. ensembles with class weights, default threshold
+  Random forest + weights                  P 0.988  R 0.598  F 0.745  PR-AUC 0.940  train 2 s
+  GBT + weights                            P 1.000  R 0.675  F 0.806  PR-AUC 0.928  train 19 s
+  Random forest + weights + IDF            P 0.988  R 0.598  F 0.745  PR-AUC 0.940  train 2 s
+  GBT + weights + IDF                      P 1.000  R 0.675  F 0.806  PR-AUC 0.928  train 19 s
+C. threshold tuned on validation (fit on first 80% of the training period)
+  Linear SVM + tuned threshold             P 0.843  R 0.706  F 0.768  PR-AUC 0.853  thr -0.9781 (valid F 0.920)  train 7 s
+  Random forest + weights + IDF + tuned thr P 0.887  R 0.758  F 0.817  PR-AUC 0.904  thr 0.2563 (valid F 0.948)  train 2 s
+  GBT + weights + IDF + tuned thr          P 0.962  R 0.767  F 0.853  PR-AUC 0.923  thr 0.0667 (valid F 0.969)  train 18 s
+D. undersampling the normal class instead of class weights (RF + IDF, default threshold)
+  Random forest + IDF, undersample 1:1     P 0.981  R 0.605  F 0.748  PR-AUC 0.929  train 2 s
+  Random forest + IDF, undersample 1:5     P 0.981  R 0.605  F 0.748  PR-AUC 0.929  train 2 s
+  Random forest + IDF, undersample 1:10    P 0.981  R 0.605  F 0.748  PR-AUC 0.929  train 2 s
+paper (BGL, sliding 6 h / 1 h): linear SVM F = 0.85, decision tree F = 0.74

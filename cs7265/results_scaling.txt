@@ -1,0 +1,4 @@
+1 executors: wrote hdfs://localhost:9000/user/mehmet/hdfs_features   elapsed 154 s   cores 2
+2 executors: wrote hdfs://localhost:9000/user/mehmet/hdfs_features   elapsed 81 s   cores 2
+4 executors: wrote hdfs://localhost:9000/user/mehmet/hdfs_features   elapsed 52 s   cores 4
+8 executors: wrote hdfs://localhost:9000/user/mehmet/hdfs_features   elapsed 33 s   cores 8
